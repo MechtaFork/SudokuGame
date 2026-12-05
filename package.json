@@ -3,12 +3,12 @@
   "version": "1.0.0",
   "private": true,
   "description": "Sudoku in one HTML page: four levels by technique, explained hints, notes, a daily puzzle and records",
-  "author": "ALEXalesha",
+  "author": "MechtaFork",
   "license": "MIT",
-  "homepage": "https://alexalesha.github.io/SudokuGame/",
+  "homepage": "https://mechtafork.github.io/SudokuGame/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ALEXalesha/SudokuGame.git"
+    "url": "git+https://github.com/MechtaFork/SudokuGame.git"
   },
   "scripts": {
     "test": "playwright test"

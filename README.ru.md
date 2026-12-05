@@ -4,9 +4,9 @@
 
 **Судоку на одной HTML-странице: четыре уровня по приёмам решения, подсказки с объяснением приёма, заметки, пауза и рекорды. Работает в браузере без сервера и без интернета: откройте `index.html` или играйте онлайн.**
 
-[**▶ Играть онлайн →**](https://alexalesha.github.io/SudokuGame/) &nbsp;·&nbsp; [English version of this file](README.md)
+[**▶ Играть онлайн →**](https://mechtafork.github.io/SudokuGame/) &nbsp;·&nbsp; [English version of this file](README.md)
 
-[![Status](https://img.shields.io/badge/status-stable-brightgreen)](#) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML) [![Website](https://img.shields.io/badge/Website-open-0A84FF?logo=googlechrome&logoColor=white)](https://alexalesha.github.io/SudokuGame/) [![Built with Claude Code](https://img.shields.io/badge/Built_with-Claude_Code-D97757?logo=claude&logoColor=white)](https://claude.com/claude-code)
+[![Status](https://img.shields.io/badge/status-stable-brightgreen)](#) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML) [![Website](https://img.shields.io/badge/Website-open-0A84FF?logo=googlechrome&logoColor=white)](https://mechtafork.github.io/SudokuGame/) [![Built with Claude Code](https://img.shields.io/badge/Built_with-Claude_Code-D97757?logo=claude&logoColor=white)](https://claude.com/claude-code)
 
 Код, тесты и документация этого проекта написаны Claude (Anthropic) в Claude Code. Идеи, проверка и решения - Алексей.
 
@@ -58,7 +58,7 @@ npm test
 
 ## История
 
-Игра сделана в сборнике [Hub](https://github.com/ALEXalesha/ALEXalesha.github.io) (папка `web/sudoku`), там она же работает в Хабе ([играть там](https://alexalesha.github.io/)). Здесь игра лежит вместе с историей коммитов.
+Игра сделана в сборнике [Hub](https://github.com/MechtaFork/MechtaFork.github.io) (папка `web/sudoku`), там она же работает в Хабе ([играть там](https://mechtafork.github.io/)). Здесь игра лежит вместе с историей коммитов.
 
 ## Лицензия
 
